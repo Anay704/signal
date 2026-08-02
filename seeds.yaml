@@ -1,0 +1,40 @@
+# Seed list of companies to track.
+# Only `name` is required. Everything else improves signal coverage:
+#   domain       — used for news search and Harmonic lookup
+#   github_repo  — "org/repo" for GitHub signals
+#   sector/stage/headcount — used for filters, and as fallback when no funding API key is set
+companies:
+  - name: LangChain
+    domain: langchain.com
+    github_repo: langchain-ai/langchain
+    sector: ai-infra
+    stage: series-b
+    headcount: 100
+
+  - name: Zed
+    domain: zed.dev
+    github_repo: zed-industries/zed
+    sector: devtools
+    stage: series-a
+    headcount: 40
+
+  - name: Astral
+    domain: astral.sh
+    github_repo: astral-sh/uv
+    sector: devtools
+    stage: seed
+    headcount: 25
+
+  - name: Modal
+    domain: modal.com
+    github_repo: modal-labs/modal-client
+    sector: ai-infra
+    stage: series-b
+    headcount: 60
+
+  - name: Resend
+    domain: resend.com
+    github_repo: resend/resend-node
+    sector: devtools
+    stage: series-a
+    headcount: 30
